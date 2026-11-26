@@ -130,7 +130,6 @@ function localDateInput(date = new Date()) {
 function dateAtNoon(date) {
   return new Date(`${date}T12:00:00.000Z`).toISOString();
 }
-
 function InfoCard({ icon: Icon, title, text }) {
   return (
     <div className="info-card">
