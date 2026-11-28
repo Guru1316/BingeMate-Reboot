@@ -141,7 +141,6 @@ function InfoCard({ icon: Icon, title, text }) {
     </div>
   );
 }
-
 function SeriesGrid({ items, account, toggleFavorite, toggleWatchlist, addTrackerEntry }) {
   return (
     <div className="series-grid">
