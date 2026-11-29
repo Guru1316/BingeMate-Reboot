@@ -122,7 +122,6 @@ function StarRating({ value = 0, onChange, label = 'Rating', readOnly = false })
     </span>
   );
 }
-
 function localDateInput(date = new Date()) {
   const localDate = new Date(date.getTime() - date.getTimezoneOffset() * 60000);
   return localDate.toISOString().slice(0, 10);
